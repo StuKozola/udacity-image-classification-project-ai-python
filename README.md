@@ -15,18 +15,27 @@ This project implements an image classification system that:
 ## Project Structure
 
 ```
-aipnd-project/
-├── model.py              # VGGClassifier class for model building and training
-├── data.py               # DataManager class for data loading and preprocessing
-├── train.py              # Training script with command-line interface
-├── predict.py            # Inference script for flower classification
-├── cat_to_name.json      # Mapping of class indices to flower names
-├── checkpoint_vgg16.pth  # Pre-trained model checkpoint
-├── flowers/              # Dataset directory (auto-downloaded)
-│   ├── train/            # Training images (training set)
-│   ├── valid/            # Validation images (validation set)
-│   └── test/             # Test images (test set)
-└── README.md             # This file
+udacity-image-classification-project-ai-python/
+├── model.py                                # VGGClassifier class for model building and training
+├── data.py                                 # DataManager class for data loading and preprocessing
+├── train.py                                # Training script with command-line interface
+├── predict.py                              # Inference script for flower classification
+├── cat_to_name.json                        # Mapping of class indices to flower names
+├── Image Classifier Project.ipynb          # Main project Jupyter notebook
+├── Image Classifier Project.html           # HTML version of the project notebook
+├── CLI Testing of train and predict.ipynb  # Notebook for testing CLI scripts
+├── README.md                               # This file
+├── LICENSE                                 # License information
+├── devcontainer.json                       # Development container configuration
+├── .gitignore                              # Git ignore rules
+├── assets/                                 # Project assets
+│   ├── Flowers.png                         # Project thumbnail/banner image
+│   └── inference_example.png               # Example inference output
+├── checkpoints/                            # Directory for saved model checkpoints (created during training)
+└── flowers/                                # Dataset directory (auto-downloaded on first run)
+    ├── train/                              # Training images
+    ├── valid/                              # Validation images
+    └── test/                               # Test images
 ```
 
 ## Features
@@ -67,7 +76,7 @@ aipnd-project/
 
 1. **Clone or download the repository**
 ```bash
-cd aipnd-project
+cd udacity-image-classification-project-ai-python-main
 ```
 
 2. **Install dependencies**
